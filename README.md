@@ -43,8 +43,8 @@ The dataset is not included in this repository. Please download it from Kaggle a
 
 | Model | Test accuracy | Macro F1 | Model size (MB) | Training time (min) |
 |---|---|---|---|---|
-| Baseline CNN | XX | XX | XX | XX |
-| MobileNetV2 | XX | XX | XX | XX |
+| Baseline CNN |0.8692 |0.8572 | 3.0 | 9.7 |
+| MobileNetV2 | 0.9141 | 0.9096 | 22.1 | 12.5 |
 
 Add the confusion matrix and a screenshot of the app here, for example:
 
@@ -113,4 +113,4 @@ Python, TensorFlow / Keras, scikit-learn, NumPy, Pandas, Matplotlib, Seaborn, Pi
 
 ## Author
 
-[Your name] - [Your university, department and semester]
+[Anum Ibrahim] - [Air University Kharian , BSAI and 3rd Semester]
